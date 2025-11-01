@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #101820, #000);
+  color: #fff;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 40px 50px;
+  border-radius: 25px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #00ffff, #00ff88);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#display {
+  font-size: 4rem;
+  font-weight: 600;
+  color: #00ffff;
+  text-shadow: 0 0 20px #00ffff;
+  margin-bottom: 30px;
+  letter-spacing: 3px;
+  transition: 0.2s;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  border: none;
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  color: #fff;
+}
+
+.start { background: #00ff88; box-shadow: 0 0 10px #00ff88; }
+.pause { background: #ffaa00; box-shadow: 0 0 10px #ffaa00; }
+.reset { background: #ff0066; box-shadow: 0 0 10px #ff0066; }
+.lap { background: #007bff; box-shadow: 0 0 10px #007bff; }
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px currentColor;
+}
+
+#laps {
+  list-style: none;
+  max-height: 200px;
+  overflow-y: auto;
+  margin-top: 20px;
+  scrollbar-width: thin;
+  scrollbar-color: #00ffff transparent;
+}
+
+#laps li {
+  background: rgba(255, 255, 255, 0.08);
+  margin: 8px 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-shadow: 0 0 10px rgba(0,255,255,0.2);
+  transition: all 0.3s ease;
+}
+
+#laps li:hover {
+  transform: scale(1.03);
+  background: rgba(0,255,255,0.1);
+}
